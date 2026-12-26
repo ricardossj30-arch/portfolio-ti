@@ -1,6 +1,6 @@
 # Portfólio de Suporte Técnico & TI
 
-Repositório com projetos práticos de diagnóstico de sistemas, redes, atendimento Help Desk e análise técnica em ambiente Windows, documentados com evidências reais e foco em clareza técnica.
+Repositório com projetos práticos de diagnóstico de sistemas, redes, atendimento Help Desk e análise técnica em ambiente Windows, documentados com evidências, procedimentos e resultados, incluindo simulações educacionais devidamente identificadas.
 
 ## Sobre
 
@@ -36,6 +36,7 @@ Diagnóstico não destrutivo em Windows 11 Pro via PowerShell 5.1, abrangendo in
 
 - **Cisco Networking Academy** — Conceitos Básicos de Redes (*Networking Basics*)
 - **Fundação Bradesco** — Fundamentos de TI: Hardware e Software
+- **SENAI-SP** — Tecnologia da Informação e Comunicação
 
 ---
 
