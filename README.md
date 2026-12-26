@@ -13,6 +13,7 @@ Os projetos abaixo registram a aplicação prática de conceitos de suporte téc
 - **Sistemas Operacionais:** Diagnóstico e inspeção de Windows 11 (hardware, processos, serviços e armazenamento)
 - **Linha de Comando & Automação:** PowerShell 5.1 (`Get-ComputerInfo`, `Get-Process`, `Get-Service`, `Get-PhysicalDisk`, `Get-Volume`, `Get-WinEvent`) e CMD
 - **Integridade & Logs:** Análise de eventos do sistema, `DISM`, `sfc /verifyonly` e filtragem preliminar de logs (`CBS.log` com `findstr`)
+- **Impressão & Periféricos:** Diagnóstico do subsistema de impressão no Windows 11 (`Get-Printer`, `Get-PrinterDriver`, `Get-PrinterPort`, `Get-PrintJob`, `Get-PnpDevice` e `PrintService/Admin`)
 - **Redes:** Diagnóstico de conectividade e resolução de nomes (`ipconfig`, `ping`, `nslookup`, `tracert`)
 - **Atendimento & Documentação:** Registro estruturado de chamados, isolamento de causa provável, proteção de dados sensíveis em evidências e relatórios técnicos em PDF
 
@@ -31,6 +32,11 @@ Documentação completa de um chamado técnico referente a um aplicativo do Wind
 
 ### [04. Diagnóstico Avançado do Windows — PowerShell](./04-diagnostico-avancado-windows)
 Diagnóstico não destrutivo em Windows 11 Pro via PowerShell 5.1, abrangendo inventário, processos/RAM, serviços essenciais, estado reportado do SSD NVMe, eventos recorrentes (`DistributedCOM`) e verificação de integridade com `DISM` e `sfc /verifyonly`.
+
+### [05. Diagnóstico e Solução de Problemas com Impressoras — Windows 11](./05-diagnostico-impressoras)
+Inspeção não destrutiva do subsistema de impressão via PowerShell (`Spooler`, impressora virtual `Microsoft Print to PDF`, drivers, portas, fila, dispositivos PnP e logs `PrintService/Admin`), acompanhada de um registro de atendimento Help Desk N1 simulado.
+
+> *Sem impressora física no ambiente de teste: o diagnóstico do sistema é real e o chamado de Help Desk está sinalizado como simulação educacional.*
 
 ## Formação Complementar
 
