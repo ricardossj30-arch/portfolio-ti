@@ -1,48 +1,42 @@
-# Portfólio de Tecnologia da Informação
+# Portfólio de Suporte Técnico & TI
 
-Olá! Este repositório reúne projetos práticos desenvolvidos durante meus estudos em Tecnologia da Informação, com foco em suporte técnico, diagnóstico de computadores, redes e atendimento Help Desk.
+Repositório com projetos práticos de diagnóstico de sistemas, redes, atendimento Help Desk e análise técnica em ambiente Windows, documentados com evidências reais e foco em clareza técnica.
 
-## Sobre mim
+## Sobre
 
-Atualmente, trabalho como Instrutor de Treinamento, desenvolvendo habilidades de comunicação, organização, resolução de problemas e orientação de equipes.
+Profissional em transição para a área de Tecnologia da Informação, com experiência prévia como Instrutor de Treinamento — rotina que exigiu comunicação objetiva, organização, análise de falhas e resolução de problemas sob pressão.
 
-Estou direcionando minha carreira para a área de TI e aprimorando meus conhecimentos por meio de cursos e atividades práticas.
+Os projetos abaixo registram a aplicação prática de conceitos de suporte técnico, infraestrutura básica e documentação estruturada.
 
-## Conhecimentos
+## Competências Técnicas
 
-- Diagnóstico básico de computadores com Windows 11
-- Identificação de informações de hardware e sistema operacional
-- Diagnóstico básico de conectividade de rede
-- Uso de ferramentas como `ipconfig`, `ping`, `nslookup` e `tracert`
-- Instalação e configuração básica de softwares
-- Atendimento, documentação e resolução estruturada de problemas
-- Hardware, montagem e manutenção básica de computadores
-
-## Formação complementar
-
-- **Fundação Bradesco:** Fundamentos de TI: Hardware e Software
-- **Cisco Networking Academy:** Conceitos Básicos de Redes
+- **Sistemas Operacionais:** Diagnóstico e inspeção de Windows 11 (hardware, processos, serviços e armazenamento)
+- **Linha de Comando & Automação:** PowerShell 5.1 (`Get-ComputerInfo`, `Get-Process`, `Get-Service`, `Get-PhysicalDisk`, `Get-Volume`, `Get-WinEvent`) e CMD
+- **Integridade & Logs:** Análise de eventos do sistema, `DISM`, `sfc /verifyonly` e filtragem preliminar de logs (`CBS.log` com `findstr`)
+- **Redes:** Diagnóstico de conectividade e resolução de nomes (`ipconfig`, `ping`, `nslookup`, `tracert`)
+- **Atendimento & Documentação:** Registro estruturado de chamados, isolamento de causa provável, proteção de dados sensíveis em evidências e relatórios técnicos em PDF
 
 ## Projetos
 
-### 1. Diagnóstico de computador — Windows 11
+### [01. Diagnóstico de Computador — Windows 11](./01-diagnostico-windows)
+Levantamento de informações do sistema, consumo de recursos, verificação de armazenamento e análise das condições básicas de operação do equipamento.
 
-Levantamento de informações do sistema, análise de utilização de recursos, verificação de armazenamento e observação das condições básicas do computador.
+### [02. Diagnóstico de Conectividade de Rede](./02-diagnostico-rede)
+Testes de configuração IP, resolução de nomes DNS, comunicação com o gateway, latência, perda de pacotes e rastreamento de rota utilizando utilitários nativos do Windows.
 
-### 2. Diagnóstico de conectividade de rede
+### [03. Simulação de Atendimento Help Desk](./03-simulacao-help-desk)
+Documentação completa de um chamado técnico referente a um aplicativo do Windows que não inicializa, cobrindo triagem, hipóteses, testes, plano de ação e validação.
 
-Utilização de comandos do Windows para verificar configurações de rede, resolução de nomes e conectividade com o gateway e endereços externos.
+> *Projeto educacional simulado — os registros e resultados fictícios estão sinalizados no documento.*
 
-### 3. Simulação de atendimento Help Desk
+### [04. Diagnóstico Avançado do Windows — PowerShell](./04-diagnostico-avancado-windows)
+Diagnóstico não destrutivo em Windows 11 Pro via PowerShell 5.1, abrangendo inventário, processos/RAM, serviços essenciais, estado reportado do SSD NVMe, eventos recorrentes (`DistributedCOM`) e verificação de integridade com `DISM` e `sfc /verifyonly`.
 
-Documentação de um chamado fictício envolvendo um aplicativo do Windows que não abre, incluindo investigação, testes, tentativas de solução e validação final.
+## Formação Complementar
 
-> **Nota:** O terceiro projeto é uma simulação educacional. Os resultados fictícios estão identificados como simulados e não representam um incidente real.
-
-## Objetivo profissional
-
-Busco uma oportunidade como Aprendiz de TI, Auxiliar de TI ou em Suporte Técnico Júnior, onde eu possa aplicar meus conhecimentos, aprender com profissionais experientes e contribuir para a resolução de problemas técnicos.
+- **Cisco Networking Academy** — Conceitos Básicos de Redes (*Networking Basics*)
+- **Fundação Bradesco** — Fundamentos de TI: Hardware e Software
 
 ---
 
-*Este portfólio está em desenvolvimento e será atualizado conforme eu concluir novos estudos e projetos.*
+*Repositório em evolução contínua conforme novos estudos e projetos práticos são concluídos.*
