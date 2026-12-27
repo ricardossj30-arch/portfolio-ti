@@ -15,6 +15,7 @@ Os projetos abaixo registram a aplicação prática de conceitos de suporte téc
 - **Integridade & Logs:** Análise de eventos do sistema, `DISM`, `sfc /verifyonly` e filtragem preliminar de logs (`CBS.log` com `findstr`)
 - **Impressão & Periféricos:** Diagnóstico do subsistema de impressão no Windows 11 (`Get-Printer`, `Get-PrinterDriver`, `Get-PrinterPort`, `Get-PrintJob`, `Get-PnpDevice` e `PrintService/Admin`)
 - **Redes:** Diagnóstico de conectividade e resolução de nomes (`ipconfig`, `ping`, `nslookup`, `tracert`)
+- **Produtividade & Colaboração:** Microsoft Office e Microsoft 365 (Excel, Word, Outlook, Teams, OneDrive, OneNote e Planner)
 - **Atendimento & Documentação:** Registro estruturado de chamados, isolamento de causa provável, proteção de dados sensíveis em evidências e relatórios técnicos em PDF
 
 ## Projetos
@@ -43,6 +44,8 @@ Inspeção não destrutiva do subsistema de impressão via PowerShell (`Spooler`
 - **Cisco Networking Academy** — Conceitos Básicos de Redes (*Networking Basics*)
 - **Fundação Bradesco** — Fundamentos de TI: Hardware e Software
 - **SENAI-SP** — Tecnologia da Informação e Comunicação
+- **SENAI-SP** — Competência Transversal: Lógica de Programação (14 horas)
+- **Fundação Bradesco** — Atendimento ao Público; Microsoft Excel 2016 (Básico); Microsoft Word 2016 (Básico e Intermediário); Microsoft Office 365 (Outlook, Teams, OneDrive, OneNote e Planner)
 
 ---
 
